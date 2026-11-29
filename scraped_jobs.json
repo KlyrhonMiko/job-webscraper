@@ -12458,5 +12458,40 @@
     "link": "https://www.onlinejobs.ph/jobseekers/job/wordpress-web-developer-digital-marketing-seo-executive-full-time-remote-1772744",
     "job_type": "Full Time",
     "id": 1780
+  },
+  {
+    "title": "AI Automation & Website Specialist",
+    "postedDate": "2026-11-29 10:00:01",
+    "link": "https://www.onlinejobs.ph/jobseekers/job/ai-automation-website-specialist-1570601",
+    "job_type": "Part Time",
+    "id": 1781
+  },
+  {
+    "title": "AI & Systems Engineer (AI Agents, GoHighLevel & Claude Code)",
+    "postedDate": "2026-11-29 06:38:10",
+    "link": "https://www.onlinejobs.ph/jobseekers/job/ai-systems-engineer-ai-agents-gohighlevel-claude-code-1772632",
+    "job_type": "Full Time",
+    "id": 1782
+  },
+  {
+    "title": "Python Backend Developer (Workers, Webhooks, Postgres, Stripe/Twilio Integrations)",
+    "postedDate": "2026-11-29 06:15:03",
+    "link": "https://www.onlinejobs.ph/jobseekers/job/python-backend-developer-workers-webhooks-postgres-stripe-twilio-integrations-1772802",
+    "job_type": "Part Time",
+    "id": 1783
+  },
+  {
+    "title": "Python Web Scraping Developer (Reddit, Forums, Reviews, News - Data Pipelines)",
+    "postedDate": "2026-11-29 06:04:53",
+    "link": "https://www.onlinejobs.ph/jobseekers/job/python-web-scraping-developer-reddit-forums-reviews-news-data-pipelines-1772800",
+    "job_type": "Part Time",
+    "id": 1784
+  },
+  {
+    "title": "Front End Web Developer (Figma to Showit)",
+    "postedDate": "2026-11-28 22:45:09",
+    "link": "https://www.onlinejobs.ph/jobseekers/job/front-end-web-developer-figma-to-showit-1772730",
+    "job_type": "Any",
+    "id": 1785
   }
 ]
